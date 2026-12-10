@@ -1,1 +1,1 @@
-{"version":"1.50.2","seq":2,"file":"elitebot-1.50.2.upd","sha256":"00f3a7b961f14dcc4d01c8699ea6b67494b183b8fbca3592d6f3f9cf8b230a6a","size":1447669,"min_from":"1.50.0","released_at":1796938170,"expires_at":1804714170,"notes":["Обновление стабильности"]}
+{"version":"1.50.3","seq":3,"file":"elitebot-1.50.3.upd","sha256":"6acbc6bbc236d19e244d4ca2ecce7d773a6f80341c38c25a5f9322ec41621b9e","size":1449228,"min_from":"1.50.0","released_at":1796939964,"expires_at":1804715964,"notes":["Исправление последовательности запуска"]}
